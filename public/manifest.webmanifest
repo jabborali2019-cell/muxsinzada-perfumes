@@ -1,0 +1,22 @@
+{
+  "name": "Muxsinzada Perfumes",
+  "short_name": "Muxsinzada",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050505",
+  "theme_color": "#050505",
+  "icons": [
+    {
+      "src": "/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/img/logo-original.png",
+      "sizes": "517x504",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

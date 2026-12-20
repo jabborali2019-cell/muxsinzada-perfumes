@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Muxsinzada Perfumes — бутик оригинальной парфюмерии. Доставка по Узбекистану.">
+  <meta property="og:title" content="Muxsinzada Perfumes">
+  <meta property="og:description" content="Бутик оригинальной парфюмерии">
+  <meta property="og:image" content="/img/logo-original.png">
+  <title>Muxsinzada Perfumes</title>
+  <link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="/img/logo-original.png" type="image/png">
+  <link rel="apple-touch-icon" href="/img/logo-original.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css?v=9">
+  <script src="https://telegram.org/js/telegram-web-app.js" async id="tgScript"></script>
+</head>
+<body>
+  <!-- Intro: анимированный вход -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__curtain">
+      <div class="intro__half intro__half--a"></div>
+      <div class="intro__half intro__half--b"></div>
+      <div class="intro__flash"></div>
+    </div>
+    <div class="intro__stage">
+      <svg class="intro__logo" viewBox="0 0 516 516">
+        <path class="il-outline" data-draw d="M258 66L450 258L258 450L66 258Z"/>
+        <path class="il-fill" d="M258 66L450 258L258 450L66 258Z"/>
+        <g fill="none" stroke="#0a0a0a" stroke-width="15" stroke-linejoin="miter">
+          <path class="il-shaft" data-draw d="M122 258H380" stroke-width="11"/>
+          <path class="il-hook" data-draw d="M238 258L318 188L268 128H228V180H254V153"/>
+          <path class="il-hook" data-draw d="M238 258L318 328L268 388H228V336H254V363"/>
+          <path class="il-bar" data-draw d="M382 238V278" stroke-width="9"/>
+        </g>
+        <polygon class="il-tail" points="108,258 126,251 126,265" fill="#0a0a0a"/>
+        <polygon class="il-head" points="386,249 408,258 386,267 391,258" fill="#0a0a0a"/>
+      </svg>
+      <div class="intro__name">MUXSINZADA</div>
+      <div class="intro__rule"></div>
+      <div class="intro__sub">PERFUMES</div>
+    </div>
+    <div class="intro__skip" data-i18n="intro.skip">Нажмите, чтобы войти</div>
+  </div>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Muxsinzada Perfumes">
+        <img class="brand__logo js-logo" src="/img/logo.svg" alt="" width="44" height="44">
+        <span class="brand__text">
+          <span class="brand__name">MUXSINZADA</span>
+          <span class="brand__sub">PERFUMES</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Меню">
+        <a href="#catalog" data-i18n="nav.catalog">Каталог</a>
+        <a href="#about" data-i18n="nav.about">О нас</a>
+        <a href="#contacts" data-i18n="nav.contacts">Контакты</a>
+        <a class="nav__ig js-instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Язык">
+          <button type="button" data-lang="uz">UZ</button>
+          <button type="button" data-lang="ru">RU</button>
+        </div>
+        <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+          <span class="cart-btn__count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn burger" id="burger" type="button" aria-label="Меню" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <canvas class="hero__particles" id="particles" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow reveal" data-i18n="hero.eyebrow">Бутик оригинальной парфюмерии</p>
+          <h1 class="hero__title reveal">
+            <span class="shimmer js-hero-title">Muxsinzada</span>
+            <em class="js-hero-subtitle">Perfumes</em>
+          </h1>
+          <p class="hero__text reveal" data-i18n="hero.text">Ароматы, которые рассказывают вашу историю. Только оригинал, бережная упаковка и доставка по всему Узбекистану.</p>
+          <div class="hero__cta reveal">
+            <a href="#catalog" class="btn btn--gold"><span data-i18n="hero.cta">Выбрать аромат</span></a>
+            <a href="#" class="btn btn--ghost js-instagram" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+              <span>@muxsinzada_perfumes</span>
+            </a>
+          </div>
+          <div class="hero__stats reveal">
+            <div><b data-count="100">0</b><span>%</span><small data-i18n="hero.s1">оригинал</small></div>
+            <div><b data-count="500">0</b><span>+</span><small data-i18n="hero.s2">ароматов</small></div>
+            <div><b data-count="24">0</b><span>/7</span><small data-i18n="hero.s3">поддержка</small></div>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="orbit orbit--1"></div>
+          <div class="orbit orbit--2"><i></i></div>
+          <div class="bottle-float" id="heroBottle"><img src="/img/hero-bottle.png" alt="Dior Sauvage Elixir" width="456" height="824" fetchpriority="high"></div>
+          <div class="hero__shadow"></div>
+        </div>
+      </div>
+      <a href="#catalog" class="scroll-hint" aria-label="Вниз"><span></span></a>
+    </section>
+
+    <!-- Brands marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>DIOR</span><i>◆</i><span>CHANEL</span><i>◆</i><span>TOM FORD</span><i>◆</i><span>CREED</span><i>◆</i>
+        <span>YSL</span><i>◆</i><span>KILIAN</span><i>◆</i><span>GUERLAIN</span><i>◆</i><span>MFK</span><i>◆</i>
+        <span>DIOR</span><i>◆</i><span>CHANEL</span><i>◆</i><span>TOM FORD</span><i>◆</i><span>CREED</span><i>◆</i>
+        <span>YSL</span><i>◆</i><span>KILIAN</span><i>◆</i><span>GUERLAIN</span><i>◆</i><span>MFK</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- Catalog -->
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="catalog.eyebrow">Коллекция</p>
+          <h2 class="section__title" data-i18n="catalog.title">Наши ароматы</h2>
+        </div>
+
+        <div class="toolbar reveal">
+          <div class="chips" role="tablist">
+            <button class="chip is-active" data-filter="all" data-i18n="cat.all">Все</button>
+            <button class="chip" data-filter="women" data-i18n="cat.women">Женские</button>
+            <button class="chip" data-filter="men" data-i18n="cat.men">Мужские</button>
+            <button class="chip" data-filter="unisex" data-i18n="cat.unisex">Унисекс</button>
+          </div>
+          <label class="search">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input type="search" id="search" data-i18n-ph="catalog.search" placeholder="Поиск аромата или бренда" autocomplete="off">
+          </label>
+        </div>
+
+        <div class="grid" id="grid">
+          <div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>
+        </div>
+        <p class="empty" id="empty" hidden data-i18n="catalog.empty">Ничего не найдено</p>
+      </div>
+    </section>
+
+    <!-- Features: видео-фон «чёрный океан» -->
+    <section class="section section--video" id="why">
+      <div class="video-bg" aria-hidden="true">
+        <video class="video-bg__media" id="oceanVideo" muted loop playsinline preload="none" poster="/video/ocean-poster.jpg">
+          <source src="/video/ocean.mp4" type="video/mp4">
+        </video>
+        <div class="video-bg__shade"></div>
+      </div>
+      <div class="container section__head reveal">
+        <p class="eyebrow" data-i18n="why.eyebrow">Почему Muxsinzada</p>
+        <h2 class="section__title" data-i18n="why.title">Сила, которая оставляет след</h2>
+      </div>
+      <div class="container features">
+        <div class="feature reveal">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3 data-i18n="f1.t">100% оригинал</h3><p data-i18n="f1.d">Только сертифицированная продукция от официальных поставщиков.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div>
+          <h3 data-i18n="f2.t">Быстрая доставка</h3><p data-i18n="f2.d">По Ташкенту — в день заказа, по Узбекистану — 1–3 дня.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="8" width="18" height="13" rx="1"/><path d="M12 8v13M3 12h18M12 8S10 3 7.5 4 9 8 12 8Zm0 0s2-5 4.5-4S15 8 12 8Z"/></svg></div>
+          <h3 data-i18n="f3.t">Подарочная упаковка</h3><p data-i18n="f3.d">Элегантная упаковка и открытка — бесплатно к каждому заказу.</p>
+        </div>
+        <div class="feature reveal">
+          <div class="feature__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg></div>
+          <h3 data-i18n="f4.t">Консультация</h3><p data-i18n="f4.d">Поможем подобрать аромат под ваш характер и случай.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about">
+        <div class="about__art reveal" aria-hidden="true">
+          <div class="about__frame"><div class="about__bottle" id="aboutBottle"><img src="/img/about-bottle.png" alt="Tom Ford Oud Wood" width="360" height="824" loading="lazy"></div></div>
+          <img class="about__badge js-logo" src="/img/logo.svg" alt="">
+        </div>
+        <div class="about__content">
+          <p class="eyebrow reveal" data-i18n="about.eyebrow">О бутике</p>
+          <h2 class="section__title reveal" data-i18n="about.title">Искусство аромата</h2>
+          <p class="reveal" data-i18n="about.p1">Muxsinzada Perfumes — это место, где парфюмерия становится искусством. Мы отбираем лучшие ароматы мировых домов, чтобы каждый нашёл свой неповторимый шлейф.</p>
+          <p class="reveal" data-i18n="about.p2">Тысячи довольных клиентов в Instagram доверяют нам свой выбор. Присоединяйтесь!</p>
+          <a href="#" class="btn btn--gold reveal js-instagram" target="_blank" rel="noopener"><span data-i18n="about.cta">Смотреть Instagram</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts -->
+    <section class="section section--dark" id="contacts">
+      <div class="container contacts">
+        <div class="contacts__info">
+          <p class="eyebrow reveal" data-i18n="contacts.eyebrow">Свяжитесь с нами</p>
+          <h2 class="section__title reveal" data-i18n="contacts.title">Контакты</h2>
+          <ul class="contact-list reveal">
+            <li><span data-i18n="contacts.phone">Телефон</span><a class="js-phone" href="#"></a></li>
+            <li><span data-i18n="contacts.address">Адрес</span><b class="js-address"></b></li>
+            <li><span data-i18n="contacts.hours">Время работы</span><b class="js-hours"></b></li>
+            <li><span>Instagram</span><a class="js-instagram js-instagram-text" href="#" target="_blank" rel="noopener"></a></li>
+            <li class="js-tg-row" hidden><span>Telegram</span><a class="js-telegram" href="#" target="_blank" rel="noopener"></a></li>
+          </ul>
+        </div>
+        <form class="card form reveal" id="contactForm" novalidate>
+          <h3 data-i18n="contacts.formTitle">Напишите нам</h3>
+          <label class="field"><span data-i18n="form.name">Имя</span><input name="name" required maxlength="80" autocomplete="name"></label>
+          <label class="field"><span data-i18n="form.phone">Телефон</span><input name="phone" type="tel" inputmode="tel" maxlength="30" autocomplete="tel" placeholder="+998"></label>
+          <label class="field"><span data-i18n="form.message">Сообщение</span><textarea name="message" rows="4" required maxlength="1000"></textarea></label>
+          <button class="btn btn--gold btn--block" type="submit"><span data-i18n="form.send">Отправить</span></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="brand">
+        <img class="brand__logo js-logo" src="/img/logo.svg" alt="" width="40" height="40">
+        <span class="brand__text"><span class="brand__name">MUXSINZADA</span><span class="brand__sub">PERFUMES</span></span>
+      </a>
+      <p>© <span id="year"></span> Muxsinzada Perfumes. <span data-i18n="footer.rights">Все права защищены.</span></p>
+    </div>
+  </footer>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Cart drawer -->
+  <aside class="drawer" id="drawer" aria-label="Корзина" aria-hidden="true">
+    <div class="drawer__head">
+      <h3 data-i18n="cart.title">Корзина</h3>
+      <button class="icon-btn" data-close type="button" aria-label="Закрыть">✕</button>
+    </div>
+    <div class="drawer__body" id="cartItems"></div>
+    <div class="drawer__foot">
+      <div class="row"><span data-i18n="cart.delivery">Доставка</span><b id="cartDelivery"></b></div>
+      <div class="row row--total"><span data-i18n="cart.total">Итого</span><b id="cartTotal">0</b></div>
+      <button class="btn btn--gold btn--block" id="checkoutBtn" type="button"><span data-i18n="cart.checkout">Оформить заказ</span></button>
+    </div>
+  </aside>
+
+  <!-- Product modal -->
+  <div class="modal" id="productModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__box modal__box--wide">
+      <button class="icon-btn modal__close" data-close type="button" aria-label="Закрыть">✕</button>
+      <div class="pm" id="pmContent"></div>
+    </div>
+  </div>
+
+  <!-- Checkout modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal__box">
+      <button class="icon-btn modal__close" data-close type="button" aria-label="Закрыть">✕</button>
+      <form class="form" id="checkoutForm" novalidate>
+        <h3 data-i18n="checkout.title">Оформление заказа</h3>
+        <label class="field"><span data-i18n="form.name">Имя</span><input name="name" required maxlength="80" autocomplete="name"></label>
+        <label class="field"><span data-i18n="form.phone">Телефон</span><input name="phone" type="tel" inputmode="tel" required maxlength="30" autocomplete="tel" placeholder="+998 __ ___ __ __"></label>
+        <label class="field"><span data-i18n="form.address">Адрес доставки</span><input name="address" maxlength="300" autocomplete="street-address"></label>
+        <label class="field"><span data-i18n="form.comment">Комментарий</span><textarea name="comment" rows="3" maxlength="500"></textarea></label>
+        <div class="row row--total"><span data-i18n="cart.total">Итого</span><b id="checkoutTotal"></b></div>
+        <button class="btn btn--gold btn--block" type="submit"><span data-i18n="checkout.submit">Подтвердить заказ</span></button>
+      </form>
+      <div class="success" id="checkoutSuccess" hidden>
+        <svg class="success__check" viewBox="0 0 52 52"><circle cx="26" cy="26" r="24" fill="none"/><path fill="none" d="m15 27 7 7 15-15"/></svg>
+        <h3 data-i18n="checkout.ok">Спасибо за заказ!</h3>
+        <p><span data-i18n="checkout.okText">Номер вашего заказа</span>: <b id="orderCode"></b></p>
+        <p class="muted" data-i18n="checkout.okHint">Мы свяжемся с вами в ближайшее время.</p>
+        <button class="btn btn--ghost" data-close type="button"><span data-i18n="checkout.continue">Продолжить покупки</span></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="/js/app.js?v=11" defer></script>
+</body>
+</html>
